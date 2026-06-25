@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моя веб-страница</title>
+
+  <!-- Подключаем шрифты один раз -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Google+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="course.css">
+</head>
+<body>
+
+  <header class="welcome">
+    <h1 class="wel">Добро пожаловать на мою веб-страницу!</h1>
+    <p>Здесь вы найдёте разнообразный контент.</p>
+  </header>
+
+  <nav>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="#section1">Раздел 1</a></li>
+      <li class="nav-item"><a href="#section2">Раздел 2</a></li>
+      <li class="nav-item"><a href="#section3">Раздел 3</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="section1">
+      <h2 class="section-title">Раздел 1: Заголовок раздела</h2>
+      <p class="section-text">Это первый раздел с некоторым текстом и изображением.</p>
+      <!-- Убрал width/height у картинки: так проще контролировать через CSS -->
+      <img src="image.jpg" class="img-card" alt="Пример изображения">
+    </section>
+
+    <section id="section2">
+      <h2 class="section-title">Раздел 2: Ещё один заголовок</h2>
+      <p>Второй раздел содержит список и таблицу.</p>
+
+      <ol class="styled-list">
+        <li>Пункт списка 1</li>
+        <li>Пункт списка 2</li>
+        <li>Пункт списка 3</li>
+      </ol>
+
+      <table class="styled-table">
+        <thead>
+          <tr>
+            <th>Заголовок колонки 1</th>
+            <th>Заголовок колонки 2</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Ячейка 1,1</td>
+            <td>Ячейка 1,2</td>
+          </tr>
+          <tr>
+            <td>Ячейка 2,1</td>
+            <td>Ячейка 2,2</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="section3">
+      <h2 class="section-title">Раздел 3: Заголовок третьего раздела</h2>
+      <p>Третий раздел с каким-то текстом и ссылкой.</p>
+      <a href="https://www.example.com" class="btn-link">Посетите наш веб-сайт</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Моя веб-страница. Все права защищены.</p>
+  </footer>
+
+</body>
+</html>
